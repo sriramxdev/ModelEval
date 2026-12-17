@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 94" width="120" height="94">
+  
+  <g transform="translate(28, 2)">
+    <rect x="2" y="2" width="60" height="60" rx="16" fill="#e8f8fd" stroke="#7dd3e8" stroke-width="3" />
+    <path d="M16 34 L22 34 L27 17 L37 47 L42 29 L48 29" fill="none" stroke="#087f9c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  
+  <text x="60" y="84" text-anchor="middle" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.3" fill="#087f9c">ModelEval</text>
+</svg>

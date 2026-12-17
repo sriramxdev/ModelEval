@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/modeleval.svg" alt="ModelEval" width="600" />
+</p>
+
 # ModelEval: Automated MLOps Benchmarking & Gating Pipeline
 
 [![CI/CD Gating Engine](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-blue?logo=github-actions)](https://github.com/sriramxdev/ModelEval/actions)

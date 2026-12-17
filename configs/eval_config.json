@@ -38,7 +38,7 @@
     "input_shape": [1, 128],
     "dtype": "long",
     "thresholds": {
-      "max_latency_ms": 30.0,
+      "max_latency_ms": 0.01,
       "max_p95_latency_ms": 200.0,
       "max_model_size_mb": 50.0,
       "max_memory_rss_mb": 256.0
